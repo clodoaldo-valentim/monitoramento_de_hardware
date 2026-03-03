@@ -1,0 +1,8 @@
+Projeto: "Hardware Insight" (Analisador de Performance)
+O que o sistema faz:
+Coleta (psutil): Captura o uso de CPU e RAM a cada segundo.
+Estrutura (Pandas): Organiza esses dados em um DataFrame (tabela inteligente).
+Visualização (Matplotlib): Gera um gráfico de linha mostrando os picos de uso.
+Interface (PySide6): Exibe tudo em uma janela profissional.
+instalação das dependências:
+pip install pandas matplotlib psutil
